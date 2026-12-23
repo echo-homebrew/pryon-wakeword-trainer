@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/echo-homebrew/pryon-wakeword-trainer/blob/main/train_custom_wakeword.ipynb)
 
-Train your own wake word for an on-device **Pryon keyword model set** in the older *DNNRT + Kaldi keyword HMM*
+Train your own wake word for an on-device **Pryon (Alexa native) keyword model set** in the older *DNNRT + Kaldi keyword HMM*
 format (a model set folder with `pryon.manifest`, `pryon.config`, `kw.cfg.json`, `dnn_quantized.mlp`, `final.mdl`,
 `phones.txt` and `*.hclg.pfst` graphs). The output is a model set folder that the device's own wake-word engine
 loads, e.g. through [hassmic / echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) on a rooted Echo.
