@@ -1,0 +1,10 @@
+# installed at runtime by the notebook; torch/torchaudio come with piper-sample-generator if missing
+piper-sample-generator>=3.1
+pronouncing
+wordfreq
+numpy
+scipy
+soundfile
+pyarrow
+torch
+anywidget
